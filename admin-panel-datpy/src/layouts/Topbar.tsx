@@ -2,7 +2,7 @@ import { Button } from "primereact/button";
 
 interface Props {
   toggleSidebar: () => void;
-  toggleTheme: () => void;
+  toggleTheme?: () => void;
 }
 
 export default function Topbar({ toggleSidebar, toggleTheme }: Props) {

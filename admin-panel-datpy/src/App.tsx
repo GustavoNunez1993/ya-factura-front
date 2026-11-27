@@ -8,7 +8,7 @@ import SubFamiliasPage from "./pages/sub_familias/SubFamiliasPage";
 import ProductosPage from "./pages/productos/ProductosPage";
 
 interface Props {
-  toggleTheme: () => void;
+  toggleTheme?: () => void;
 }
 
 function App({ toggleTheme }: Props) {

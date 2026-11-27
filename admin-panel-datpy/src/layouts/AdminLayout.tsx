@@ -5,11 +5,9 @@ import Sidebar from "../components/Sidebar";
 import Topbar from "./Topbar";
 import BreadcrumbsNav from "../components/BreadcrumbsNav";
 
-const drawerWidth = 240;
-const miniWidth = 80;
 
 interface Props {
-  toggleTheme: () => void;
+  toggleTheme?: () => void;
 }
 
 export default function AdminLayout({ toggleTheme }: Props) {
